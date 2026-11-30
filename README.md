@@ -1,4 +1,4 @@
-# OverrelianceExperiment
+# The Decision to Verify: How Trust Shapes Verification Behavior and Reliance on Conversational Agents
 
 Code for an online experiment on overreliance and verification behavior with a conversational search agent.
 
